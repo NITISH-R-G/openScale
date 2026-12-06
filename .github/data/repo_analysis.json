@@ -132,18 +132,18 @@
     "android_app/app/src/androidTest/java/com/health/openscale/core/usecase"
   ],
   "languages": [
-    "Markdown",
     "XML",
     "Kotlin",
-    "C/C++ (Arduino)"
+    "C/C++ (Arduino)",
+    "Markdown"
   ],
   "frameworks": [
     "Android"
   ],
   "build_tools": [
+    "Bundler",
     "Gradle",
-    "Fastlane",
-    "Bundler"
+    "Fastlane"
   ],
   "key_files": [
     "./LICENSE",
